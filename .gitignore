@@ -40,3 +40,7 @@ Thumbs.db
 
 *.tsbuildinfo
 .next/
+
+# Subscriber PII (GDPR protection - never commit to public repo)
+content/articles/subscribers.json
+content/articles/subscribers*.json
